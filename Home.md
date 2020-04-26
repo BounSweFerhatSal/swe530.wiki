@@ -19,6 +19,7 @@ Here are the files and what are they about :
 
 [BookStoreModules-Class Diagrams.jpg](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStoreModules-Class%20Diagrams.jpg) is our class diagram.
 
+[SWE 530 BPMN.png](https://github.com/BounSweFerhatSal/swe530/blob/master/SWE%20530%20BPMN.png) is our BPMN diagram
 
 
 
