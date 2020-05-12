@@ -23,6 +23,7 @@ Here are the files and what are they about :
 
  [Factory Method Design Pattern](https://github.com/BounSweFerhatSal/swe530/blob/master/design_patterns/factory_method_pattern/Factory%20Method%20Pattern.odp)
 
+[State Design Pattern](https://github.com/BounSweFerhatSal/swe530/blob/master/design_patterns/state_pattern/STATE%20DESIGN%20PATTERN.pptx)
 
 
 
