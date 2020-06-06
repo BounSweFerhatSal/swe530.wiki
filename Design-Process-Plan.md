@@ -24,9 +24,9 @@
 
 ## Create the Diagrams Specified 
 
-- [ ] Review and Modify the Use Cases 
+- [x] Review and Modify the Use Cases 
 
-   - [ ]  Confirm there exists a use case for each functional SRS Requirement.
+   - [x]  Confirm there exists a use case for each functional SRS Requirement.
 
 - [ ] Review and Modify the Class Diagram 
 
