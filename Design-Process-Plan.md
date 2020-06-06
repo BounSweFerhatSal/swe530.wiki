@@ -18,7 +18,7 @@
 
    - [x]  Create (Review and Modify) the **Use Case Diagrams**
    - [x]  Create (Review and Modify) the **Class Diagrams**  
-   - [ ]  Specify the **"Use Cases"** for creating **Sequence Diagrams**
+   - [x]  Specify the **"Use Cases"** for creating **Sequence Diagrams**
    - [ ]  Specify the **" System Behaviors"** for creating **State Diagrams**
    - [ ]  Specify the **Activities** for creating **BPMN Diagrams**
 
