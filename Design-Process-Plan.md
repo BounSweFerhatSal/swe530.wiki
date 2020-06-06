@@ -30,9 +30,9 @@
 
 - [ ] Review and Modify the Class Diagram 
 
-    - [ ]  Add missing methods 
+    - [x]  Add missing methods 
     - [ ]  Add Control Classes (?) 
-    - [ ]  Remove Redundant Numbers in Class Relations
+    - [x]  Remove Redundant Numbers in Class Relations
 
 - [ ]  Create the the Sequence Diagrams for specified Use Cases 
 
