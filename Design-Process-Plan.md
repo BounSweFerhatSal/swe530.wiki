@@ -11,8 +11,8 @@
 
 ## Analyse the SRS Document : 
 
-* Determine the redundant requirements and Cut Of them if possible
-* Add if a missing key point is missed 
+  - [ ] Determine the redundant requirements and Cut Of them if possible
+  - [ ] Add if a missing key point is missed 
 
 ## Specify What Diagram Will Be Created For   
 
@@ -52,7 +52,11 @@
     - [ ] Replace the lanes of API and System?
     - [ ] Customer can not communicate with API ( POS + Delivery API )  directly, it must be done via the system 
     - [ ] Careful about the direction, always use left-to-right.
-    - [ ] Add Exception handling part ( at least one customer side eception and one supplier side ) 
+    - [ ] Add Exception handling part ( at least one customer side exception and one supplier side ) 
+
+- [ ]  Create and review the Prototype 
+ 
+
 
 
 
