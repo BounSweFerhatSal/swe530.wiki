@@ -56,6 +56,9 @@
 
 - [ ]  Create and review the Prototype 
  
+- [ ] Modify the Repo Folders 
+- [ ] Create a Presentation for the project (?)
+
 
 
 
