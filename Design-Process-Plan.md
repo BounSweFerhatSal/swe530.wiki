@@ -16,10 +16,54 @@
 
 ## Specify What Diagram Will Be Created For   
 
-* Create (Review and Modify) the **Use Case Diagrams **
-* Create (Review and Modify) the Class Diagrams  
-* Specify the **"Use Cases"** for creating **Sequence Diagrams**
-* Specify the **" System Behaviors"** for creating **State Diagrams**
+   - [ ]  Create (Review and Modify) the **Use Case Diagrams**
+   - [ ]  Create (Review and Modify) the **Class Diagrams**  
+   - [ ]  Specify the **"Use Cases"** for creating **Sequence Diagrams**
+   - [ ]  Specify the **" System Behaviors"** for creating **State Diagrams**
+   - [ ]  Specify the **Activities** for creating **BPMN Diagrams**
+
+## Create the Diagrams Specified 
+
+- [ ] Review and Modify the Use Cases 
+
+   - [ ]  Confirm there exists a use case for each functional SRS Requirement.
+
+- [ ] Review and Modify the Class Diagram 
+
+    - [ ]  Add missing methods 
+    - [ ]  Add Control Classes (?) 
+    - [ ]  Remove Redundant Numbers in Class Relations
+
+- [ ]  Create the the Sequence Diagrams for specified Use Cases 
+
+- [ ]  Create the the State Diagrams for specified System Behaviours :
+
+    Here is some comments of the Instructor : 
+    - [ ]  Nest the diagram with in a rectangle 
+    - [ ]  Cancel Order is not possible ? Check Error Conditions ?
+    - [ ]  State amount check is redundant ? 
+    - [ ]  Show activities after state has updated 
+    - [ ]  States should have rounded corners 
+    - [ ]  Put end state to the state chart 
+
+- [ ]  Create the the BPNM Diagrams for specified System Behaviours
+
+    Here are some comments of the Instructor : 
+    - [ ] Replace the lanes of API and System?
+    - [ ] Customer can not communicate with API ( POS + Delivery API )  directly, it must be done via the system 
+    - [ ] Careful about the direction, always use left-to-right.
+    - [ ] Add Exception handling part ( at least one customer side eception and one supplier side ) 
+
+
+
+    
+
+
+
+  
+
+ 
+
 
 
 
