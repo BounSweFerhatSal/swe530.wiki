@@ -20,7 +20,7 @@
    - [x]  Create (Review and Modify) the **Class Diagrams**  
    - [x]  Specify the **"Use Cases"** for creating **Sequence Diagrams**
    - [x]  Specify the **" System Behaviors"** for creating **State Diagrams**
-   - [ ]  Specify the **Activities** for creating **BPMN Diagrams**
+   - [x]  Specify the **Activities** for creating **BPMN Diagrams**
 
 ## Create the Diagrams Specified 
 
