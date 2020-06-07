@@ -42,7 +42,7 @@
 
     Here are some comments of the Instructor : 
     - [x] Replace the lanes of API and System?
-    - [ ] Customer can not communicate with API ( POS + Delivery API )  directly, it must be done via the system 
+    - [x] Customer can not communicate with API ( POS + Delivery API )  directly, it must be done via the system 
     - [ ] Careful about the direction, always use left-to-right.
     - [ ] Add Exception handling part ( at least one customer side exception and one supplier side ) 
 
