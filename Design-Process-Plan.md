@@ -28,10 +28,10 @@
 
    - [x]  Confirm there exists a use case for each functional SRS Requirement.
 
-- [ ] Review and Modify the Class Diagram 
+- [x] Review and Modify the Class Diagram 
 
     - [x]  Add missing methods 
-    - [ ]  Add Control Classes (?) 
+    - [x]  Add Control Classes
     - [x]  Remove Redundant Numbers in Class Relations
 
 - [x]  Create the the Sequence Diagrams for specified Use Cases 
