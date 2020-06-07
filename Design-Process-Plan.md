@@ -19,7 +19,7 @@
    - [x]  Create (Review and Modify) the **Use Case Diagrams**
    - [x]  Create (Review and Modify) the **Class Diagrams**  
    - [x]  Specify the **"Use Cases"** for creating **Sequence Diagrams**
-   - [ ]  Specify the **" System Behaviors"** for creating **State Diagrams**
+   - [x]  Specify the **" System Behaviors"** for creating **State Diagrams**
    - [ ]  Specify the **Activities** for creating **BPMN Diagrams**
 
 ## Create the Diagrams Specified 
@@ -34,17 +34,9 @@
     - [x]  Add Control Classes
     - [x]  Remove Redundant Numbers in Class Relations
 
-- [x]  Create the the Sequence Diagrams for specified Use Cases 
+- [x]  Create the Sequence Diagrams for specified Use Cases 
 
-- [ ]  Create the the State Diagrams for specified System Behaviours :
-
-    Here is some comments of the Instructor : 
-    - [ ]  Nest the diagram with in a rectangle 
-    - [ ]  Cancel Order is not possible ? Check Error Conditions ?
-    - [ ]  State amount check is redundant ? 
-    - [ ]  Show activities after state has updated 
-    - [ ]  States should have rounded corners 
-    - [ ]  Put end state to the state chart 
+- [x]  Create the State Diagrams for specified System Behaviours :
 
 - [ ]  Create the the BPNM Diagrams for specified System Behaviours
 
