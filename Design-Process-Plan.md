@@ -38,18 +38,17 @@
 
 - [x]  Create the State Diagrams for specified System Behaviours :
 
-- [ ]  Create the the BPNM Diagrams for specified System Behaviours
+- [x]  Create the the BPNM Diagrams for specified System Behaviours
 
     Here are some comments of the Instructor : 
     - [x] Replace the lanes of API and System?
     - [x] Customer can not communicate with API ( POS + Delivery API )  directly, it must be done via the system 
-    - [ ] Careful about the direction, always use left-to-right.
-    - [ ] Add Exception handling part ( at least one customer side exception and one supplier side ) 
+    - [x] Careful about the direction, always use left-to-right.
+    - [x] Add Exception handling part ( at least one customer side exception and one supplier side ) 
 
 - [ ]  Create and review the Prototype 
  
-- [ ] Modify the Repo Folders 
-- [ ] Create a Presentation for the project (?)
+- [ ] Modify the Repo Folders
 
 
 
