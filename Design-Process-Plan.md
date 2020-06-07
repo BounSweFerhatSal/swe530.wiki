@@ -34,7 +34,7 @@
     - [ ]  Add Control Classes (?) 
     - [x]  Remove Redundant Numbers in Class Relations
 
-- [ ]  Create the the Sequence Diagrams for specified Use Cases 
+- [x]  Create the the Sequence Diagrams for specified Use Cases 
 
 - [ ]  Create the the State Diagrams for specified System Behaviours :
 
