@@ -9,17 +9,36 @@ Here are the files and what are they about :
 
 [SWE 530 - BookStore Application.pdf](https://github.com/BounSweFerhatSal/swe530/blob/master/SWE%20530%20%20-%20BookStore%20Application.pdf) is our SRS document.
 
+***
+
 ### Design : 
+
+**Use Case Diagrams :**
 
 [BookStore_Use_Case_FrontOffice.png](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStore_Use_Case_FrontOffice.png)  and [BookStore_UseCase_BackOffice.png](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStore_UseCase_BackOffice.png) files are our Use Case Diagrams.
 
-[BookStoreModules.png](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStoreModules.png) is our Module Diagram.
-
-[BookStoreModules-State Chart.jpg](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStoreModules-State%20Chart.jpg) is the state chart of the Order Class.
+**Class Diagrams :**
 
 [BookStoreModules-Class Diagrams.jpg](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStoreModules-Class%20Diagrams.jpg) is our class diagram.
 
+
+**Module Diagram :**
+
+[BookStoreModules.png](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStoreModules.png) is our Module Diagram.
+
+**State Diagrams :**
+
+[BookStoreModules-State Chart.jpg](https://github.com/BounSweFerhatSal/swe530/blob/master/BookStoreModules-State%20Chart.jpg) is the state chart of the Order Class.
+
+
+**BPMN Diagrams :**
+
 [SWE 530 BPMN.png](https://github.com/BounSweFerhatSal/swe530/blob/master/SWE%20530%20BPMN.png) is our BPMN diagram
+
+
+***
+
+### Design Patterns
 
  [Factory Method Design Pattern](https://github.com/BounSweFerhatSal/swe530/blob/master/design_patterns/factory_method_pattern/Factory%20Method%20Pattern.odp)
 
