@@ -1,6 +1,6 @@
 # Welcome to the SWE 530 Design, Term Project Repo Wiki!
 
-Our team consists of 3 people: Ferhat SAL, Orkun Muti and Hasan Gökçe. Our project is about designing a Book Store e-Commerce web application. Here in this repo, we are storing our work as "files" which are the result of our weekly studies. 
+Our team consists of 3 people: Ferhat SAL, Orkun Muti and Hasan Gökçe. Our project is about designing a **Book Store e-Commerce web application**. Here in this repo, we are storing our work as "files" which are the result of our weekly studies. 
 
 Here is our folder structure and what are they about : 
 
