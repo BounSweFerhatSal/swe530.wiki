@@ -57,6 +57,9 @@ Project prototypes can be found [here](https://github.com/BounSweFerhatSal/swe53
 
 
 
+***
+**Advise Book :** https://www.amazon.com/Software-Architecture-Practice-3e-Bass/dp/9332502307/ref=sr_1_1?dchild=1&keywords=software+architecture&qid=1591637616&sr=8-1
+
 
 
 
